@@ -361,6 +361,8 @@ Possible future enhancements include:
 * Encrypted log storage
 
 ---
+## 👩‍💻 Authors
+Diya Pahooja
 
 
 ## ⭐ Acknowledgement
